@@ -1,11 +1,12 @@
 table {
     border-collapse: collapse;
     text-align: center;
+    padding: 5px;
 }
 
 table th {
     border: 1px solid;
-    padding: 5px 50px;
+    padding: 5px 25px;
     background: #ccc;
 }
 
