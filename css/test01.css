@@ -1,0 +1,22 @@
+#table01 {
+    border-collapse: collapse;
+    text-align: center;
+    padding: 5px;
+}
+
+#table01 th {
+    background: #ccc;
+    border: 1px solid;
+    padding: 5px 25px;
+    
+}
+
+#table01 td {
+    border: 1px solid;
+    padding: 5px 0px;
+}
+
+#table01 td button{
+    border: 1px solid;
+    margin: 5px 3px;
+}

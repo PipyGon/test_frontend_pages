@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./javascript/test01.js"></script>
+    <link rel="stylesheet" href="./css/test01.css">
+</head>
+<body>
+    <table id="table01">
+        <button onclick="addRow()">Add New Row</button>
+        <button onclick="addRowWithPromot()">Add Row With Promot</button>
+        <tr>
+            <th>Name</th>
+            <th>Contract Method</th>
+            <th>Options</th>
+        </tr>
+        <tr>
+            <td>Zhang San</td>
+            <td>1234567890</td>
+            <td><button onclick="editRow(this)">Change</button><button onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+    </table>
+</body>
+</html>
